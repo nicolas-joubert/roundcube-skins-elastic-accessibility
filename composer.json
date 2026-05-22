@@ -1,0 +1,21 @@
+{
+    "name": "nicolas-joubert/roundcube-skins-elastic-accessibility",
+    "type": "roundcube-skin",
+    "description": "Improve Accessibility of the default Elastic skin",
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "Nicolas Joubert",
+            "email": "webmaster@nvirenque.com",
+            "homepage": "https://github.com/nicolas-joubert"
+        }
+    ],
+    "require": {
+        "roundcube/plugin-installer": ">=0.3.0"
+    },
+    "extra": {
+        "roundcube": {
+            "min-version": "1.6.0"
+        }
+    }
+}

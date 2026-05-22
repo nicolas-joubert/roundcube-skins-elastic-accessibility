@@ -1,0 +1,10 @@
+{
+	"name": "Elastic Accessibility",
+	"extends": "elastic",
+	"author": "nvirenque.com",
+	"license": "Creative Commons Attribution-ShareAlike",
+	"license-url": "http://creativecommons.org/licenses/by-sa/3.0/",
+	"links": {
+		"stylesheet": {"href": "/styles/custom.css"}
+	}
+}
